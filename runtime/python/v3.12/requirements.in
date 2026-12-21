@@ -39,3 +39,10 @@ langdetect
 
 psycopg[binary]
 pymilvus
+
+# databases: MySQL, Oracle (thin mode, no client libraries) and SQL Server
+# python-tds is used because pymssql is LGPL; it needs pyOpenSSL for TLS
+pymysql
+oracledb
+python-tds
+pyopenssl
